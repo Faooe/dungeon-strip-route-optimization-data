@@ -12,7 +12,7 @@ Kode (`.js`, `.mjs`, `.py`) menggunakan [MIT](LICENSE). Data, gambar analisis,
 dan dokumentasi menggunakan [CC BY 4.0](DATA_LICENSE.md). Kredit pencipta
 data tercantum dalam berkas lisensi data.
 
-Versi data yang dirujuk naskah adalah [tag v1.0.2](https://github.com/Faooe/dungeon-strip-route-optimization-data/tree/v1.0.2).
+Versi data yang dirujuk naskah adalah [tag v1.0.4](https://github.com/Faooe/dungeon-strip-route-optimization-data/tree/v1.0.4). Analisis tambahan setelah review terdapat di `Studi_Rute_Fase3/Analisis_Review`. Berkas audit artikel mencatat versi naskah 13 halaman dengan 10 tabel; naskah Word/PDF tetap disimpan terpisah.
 
 Panduan reproduksi berurutan ada di [REPRODUKSI.md](REPRODUKSI.md).
 

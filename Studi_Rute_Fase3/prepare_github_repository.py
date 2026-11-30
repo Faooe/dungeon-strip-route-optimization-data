@@ -24,7 +24,7 @@ Kode (`.js`, `.mjs`, `.py`) menggunakan [MIT](LICENSE). Data, gambar analisis,
 dan dokumentasi menggunakan [CC BY 4.0](DATA_LICENSE.md). Kredit pencipta
 data tercantum dalam berkas lisensi data.
 
-Versi data yang dirujuk naskah adalah [tag v1.0.2](https://github.com/Faooe/dungeon-strip-route-optimization-data/tree/v1.0.2).
+Versi data yang dirujuk naskah adalah [tag v1.0.4](https://github.com/Faooe/dungeon-strip-route-optimization-data/tree/v1.0.4).
 
 Panduan reproduksi berurutan ada di [REPRODUKSI.md](REPRODUKSI.md).
 

@@ -15,8 +15,8 @@ from pypdf import PdfReader
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 ARTICLE = ROOT / "work" / "artikel_json_dungeon_strip_phase3.md"
-DOCX = HERE.parent / "Artikel_JSON_Dungeon_Strip" / "Revisi_13_Artikel_JSON_Dungeon_Strip.docx"
-PDF = HERE.parent / "Artikel_JSON_Dungeon_Strip" / "Pratinjau_Revisi_13_Artikel_JSON_Dungeon_Strip.pdf"
+DOCX = HERE.parent / "Artikel_JSON_Dungeon_Strip" / "Revisi_21_Artikel_JSON_Dungeon_Strip.docx"
+PDF = HERE.parent / "Artikel_JSON_Dungeon_Strip" / "Revisi_21_Artikel_JSON_Dungeon_Strip.pdf"
 source = ARTICLE.read_text(encoding="utf-8")
 summary = json.loads((HERE / "exhaustive_summary.json").read_text(encoding="utf-8"))
 records = list(csv.DictReader((HERE / "exhaustive_per_seed.csv").open(encoding="utf-8", newline="")))
@@ -50,10 +50,10 @@ def main():
     check("Kata judul paling banyak 14", len(title.split()) <= 14, True)
     check("Jumlah halaman 8–13", 8 <= len(pdf.pages) <= 13, True)
     check("Jumlah gambar", len(doc.inline_shapes), 3)
-    check("Jumlah tabel", len(doc.tables), 9)
-    check("Tabel 3 hanya tiga ukuran yang memakai statistik kolom", len(doc.tables[2].rows), 4)
-    check("Tabel 3 tanpa tanda nilai kosong", any('—' in c.text for row in doc.tables[2].rows for c in row.cells), False)
-    check("Tabel 5 tanpa tanda nilai kosong", any('—' in c.text for row in doc.tables[4].rows for c in row.cells), False)
+    check("Jumlah tabel", len(doc.tables), 10)
+    check("Tabel 4 hanya tiga ukuran yang memakai statistik kolom", len(doc.tables[3].rows), 4)
+    check("Tabel 4 tanpa tanda nilai kosong", any('—' in c.text for row in doc.tables[3].rows for c in row.cells), False)
+    check("Tabel 6 tanpa tanda nilai kosong", any('—' in c.text for row in doc.tables[5].rows for c in row.cells), False)
     for name, next_name, minimum in (("1. PENDAHULUAN", "2. METODOLOGI PENELITIAN", 700),
                                      ("2. METODOLOGI PENELITIAN", "3. HASIL DAN PEMBAHASAN", 500),
                                      ("3. HASIL DAN PEMBAHASAN", "4. KESIMPULAN", 1800),
@@ -77,7 +77,7 @@ def main():
                      if re.match(r"Tabel \d+\.", p.text)]
     figure_numbers = [int(re.match(r"Gambar (\d+)\.", p.text).group(1)) for p in doc.paragraphs
                       if re.match(r"Gambar \d+\.", p.text)]
-    check("Urutan tabel", table_numbers, list(range(1, 10)))
+    check("Urutan tabel", table_numbers, list(range(1, 11)))
     check("Urutan gambar", figure_numbers, [1, 2, 3])
     ref_paragraphs=[p for p in doc.paragraphs if re.match(r'^\[\d+\] ',p.text)]
     check("Jumlah paragraf referensi",len(ref_paragraphs),20)
@@ -103,7 +103,7 @@ def main():
             check("Spasi judul bagian", (paragraph.paragraph_format.space_before.pt,
                                          paragraph.paragraph_format.space_after.pt), (18, 6))
     check("Tautan data publik", "https://github.com/Faooe/dungeon-strip-route-optimization-data" in source, True)
-    check("Naskah menunjuk versi data bertag", "https://github.com/Faooe/dungeon-strip-route-optimization-data/tree/v1.0.2" in source, True)
+    check("Naskah menunjuk versi data bertag", "https://github.com/Faooe/dungeon-strip-route-optimization-data/tree/v1.0.4" in source, True)
     check("Keterangan repositori tetap ringkas", "Naskah artikel tidak disertakan" in source or "lisensi MIT" in source, False)
     check("Tidak ada placeholder data publik", "[URL/DOI Zenodo-GitHub - ISI PENULIS]" in source, False)
     check("Tidak ada path pribadi di naskah", bool(re.search(r"C:[/\\]Users", source)), False)
@@ -121,8 +121,8 @@ def main():
     check("Seed optimum nol", summary['zero_exact']['total'], 101)
     check("Tanpa Peti/Toko", summary['zero_exact']['no_reward_rooms'], 39)
     check("Satu Peti/Toko", summary['zero_exact']['one_reward_room'], 62)
-    check("Tabel 2 berisi lima pilihan titik awal",len(doc.tables[1].rows),6)
-    check("Tabel 6 memuat waktu enumerasi",any('19,451' in c.text for row in doc.tables[5].rows for c in row.cells),True)
+    check("Tabel 3 berisi lima pilihan titik awal",len(doc.tables[2].rows),6)
+    check("Tabel 7 memuat waktu enumerasi",any('19,451' in c.text for row in doc.tables[6].rows for c in row.cells),True)
     latency=json.loads((HERE/'phase5_latency_summary.json').read_text(encoding='utf-8'))
     eight=json.loads((HERE/'phase5_eight_starts_test_summary.json').read_text(encoding='utf-8'))
     check("Persentil 99 enumerasi",latency['methods']['exact']['p99_ms'],232.011559,1e-6)
@@ -135,7 +135,7 @@ def main():
     check("Naskah menyebut sensitivitas tambahan",'999 seed' in source and '992 seed' in source,True)
     check("Naskah membedakan pengukuran ulang",'Node.js v24.22.3' in source and 'v22.20.0' in source,True)
     check("Naskah tidak membatasi enumerasi pada 744",'hanya menunjukkan kesetaraan jumlah evaluasi' in source,True)
-    check("Tabel 8 rerata seluruh optimum",any('Rerata seluruh' in c.text for row in doc.tables[7].rows for c in row.cells),True)
+    check("Tabel 9 rerata seluruh optimum",any('Rerata seluruh' in c.text for row in doc.tables[8].rows for c in row.cells),True)
     check("Gambar 2 menyebut seed U0013",any('Gambar 2.' in p.text and 'U0013' in p.text for p in doc.paragraphs),True)
     figure2 = HERE.parent / 'Artikel_JSON_Dungeon_Strip' / 'Gambar_2_Graf_U0013_Awal_dan_Optimasi.png'
     digest = hashlib.sha256(figure2.read_bytes()).digest()
@@ -148,7 +148,7 @@ def main():
     check("Lokal minimum tetap", sum(int(r['local_swap_repair_minimum']) == int(r['original_minimum']) for r in records), 457)
     check("Peta awal selisih nol", sum(int(r['original_gap']) == 0 for r in records), 410)
     check("Lokal selisih nol", sum(int(r['local_swap_repair_gap']) == 0 for r in records), 932)
-    example_cells = [[cell.text for cell in row.cells] for row in doc.tables[3].rows]
+    example_cells = [[cell.text for cell in row.cells] for row in doc.tables[4].rows]
     check("Contoh U0013 peta awal", example_cells[1], ['U0013','Peta awal','1','4','1','3'])
     check("Contoh U0067 pencarian lokal", example_cells[9], ['U0067','Pencarian lokal','3','3','3','0'])
     check("Contoh U0067 optimum", example_cells[10], ['U0067','Optimum eksak','4','4','4','0'])
