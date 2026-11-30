@@ -1,0 +1,18 @@
+{
+  "original": {
+    "optimal_first_two": 37,
+    "optimal_all_four": 14
+  },
+  "random_search": {
+    "optimal_first_two": 100,
+    "optimal_all_four": 99
+  },
+  "genetic_algorithm": {
+    "optimal_first_two": 100,
+    "optimal_all_four": 99
+  },
+  "local_swap_repair": {
+    "optimal_first_two": 99,
+    "optimal_all_four": 95
+  }
+}

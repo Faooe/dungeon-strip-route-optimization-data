@@ -1,0 +1,56 @@
+[
+  {
+    "config": "reference",
+    "population": 24,
+    "generations": 30,
+    "mutation": 0.8,
+    "evaluations_per_graph": 744,
+    "optimal_first_two": 90,
+    "optimal_all_four": 90
+  },
+  {
+    "config": "mutation_0_2",
+    "population": 24,
+    "generations": 30,
+    "mutation": 0.2,
+    "evaluations_per_graph": 744,
+    "optimal_first_two": 90,
+    "optimal_all_four": 90
+  },
+  {
+    "config": "mutation_0_5",
+    "population": 24,
+    "generations": 30,
+    "mutation": 0.5,
+    "evaluations_per_graph": 744,
+    "optimal_first_two": 90,
+    "optimal_all_four": 90
+  },
+  {
+    "config": "mutation_1_0",
+    "population": 24,
+    "generations": 30,
+    "mutation": 1.0,
+    "evaluations_per_graph": 744,
+    "optimal_first_two": 90,
+    "optimal_all_four": 90
+  },
+  {
+    "config": "population_12",
+    "population": 12,
+    "generations": 61,
+    "mutation": 0.8,
+    "evaluations_per_graph": 744,
+    "optimal_first_two": 90,
+    "optimal_all_four": 89
+  },
+  {
+    "config": "population_8",
+    "population": 8,
+    "generations": 92,
+    "mutation": 0.8,
+    "evaluations_per_graph": 744,
+    "optimal_first_two": 90,
+    "optimal_all_four": 90
+  }
+]

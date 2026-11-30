@@ -1,5 +1,11 @@
 # Reproduksi data Dungeon Strip
 
+Analisis tambahan setelah review tersedia di
+`Studi_Rute_Fase3/Analisis_Review/README.md`. Analisis tersebut tidak mengubah
+hasil uji utama dan menyertakan data pengulangan inisialisasi, sensitivitas GA,
+benchmark dengan pemanasan seragam, serta kode masukan generator yang tidak
+berurutan.
+
 Jalankan perintah dari akar salinan repositori baru. Naskah Word/PDF tidak ada di
 repositori. Kode game yang dipakai ialah
 `Studi_Rute_Fase2/phase2_test/logika_snapshot.js` dengan SHA-256

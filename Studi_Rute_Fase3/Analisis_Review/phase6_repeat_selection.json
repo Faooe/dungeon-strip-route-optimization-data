@@ -1,0 +1,362 @@
+[
+  {
+    "seed": "2025-05-13",
+    "group": "kecil"
+  },
+  {
+    "seed": "2026-06-28",
+    "group": "kecil"
+  },
+  {
+    "seed": "2025-02-21",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-01-21",
+    "group": "kecil"
+  },
+  {
+    "seed": "2025-09-30",
+    "group": "kecil"
+  },
+  {
+    "seed": "2025-04-22",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-03-22",
+    "group": "kecil"
+  },
+  {
+    "seed": "2025-08-20",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-05-01",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-04-05",
+    "group": "kecil"
+  },
+  {
+    "seed": "2025-08-12",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-12-24",
+    "group": "kecil"
+  },
+  {
+    "seed": "2025-10-02",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-11-08",
+    "group": "kecil"
+  },
+  {
+    "seed": "2025-03-18",
+    "group": "kecil"
+  },
+  {
+    "seed": "2025-03-13",
+    "group": "kecil"
+  },
+  {
+    "seed": "2026-03-16",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-02-09",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-05-09",
+    "group": "kecil"
+  },
+  {
+    "seed": "2026-01-06",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-11-28",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-02-20",
+    "group": "kecil"
+  },
+  {
+    "seed": "2025-03-08",
+    "group": "kecil"
+  },
+  {
+    "seed": "2026-01-04",
+    "group": "kecil"
+  },
+  {
+    "seed": "2026-02-24",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-06-15",
+    "group": "kecil"
+  },
+  {
+    "seed": "2026-04-26",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-02-10",
+    "group": "kecil"
+  },
+  {
+    "seed": "2024-06-07",
+    "group": "kecil"
+  },
+  {
+    "seed": "2025-02-19",
+    "group": "kecil"
+  },
+  {
+    "seed": "2025-07-01",
+    "group": "menengah"
+  },
+  {
+    "seed": "2025-03-02",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-05-14",
+    "group": "menengah"
+  },
+  {
+    "seed": "2026-08-10",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-09-28",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-10-23",
+    "group": "menengah"
+  },
+  {
+    "seed": "2025-11-13",
+    "group": "menengah"
+  },
+  {
+    "seed": "2025-02-13",
+    "group": "menengah"
+  },
+  {
+    "seed": "2026-03-30",
+    "group": "menengah"
+  },
+  {
+    "seed": "2026-06-18",
+    "group": "menengah"
+  },
+  {
+    "seed": "2026-06-03",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-07-01",
+    "group": "menengah"
+  },
+  {
+    "seed": "2025-11-15",
+    "group": "menengah"
+  },
+  {
+    "seed": "2025-07-05",
+    "group": "menengah"
+  },
+  {
+    "seed": "2026-04-02",
+    "group": "menengah"
+  },
+  {
+    "seed": "2025-08-30",
+    "group": "menengah"
+  },
+  {
+    "seed": "2025-02-18",
+    "group": "menengah"
+  },
+  {
+    "seed": "2025-10-31",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-06-12",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-04-11",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-05-24",
+    "group": "menengah"
+  },
+  {
+    "seed": "2025-12-26",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-12-08",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-12-05",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-12-30",
+    "group": "menengah"
+  },
+  {
+    "seed": "2025-11-19",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-01-20",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-06-01",
+    "group": "menengah"
+  },
+  {
+    "seed": "2024-07-07",
+    "group": "menengah"
+  },
+  {
+    "seed": "2025-05-10",
+    "group": "menengah"
+  },
+  {
+    "seed": "2026-03-24",
+    "group": "besar"
+  },
+  {
+    "seed": "2025-06-08",
+    "group": "besar"
+  },
+  {
+    "seed": "2024-04-15",
+    "group": "besar"
+  },
+  {
+    "seed": "2024-05-07",
+    "group": "besar"
+  },
+  {
+    "seed": "2025-07-09",
+    "group": "besar"
+  },
+  {
+    "seed": "2024-09-19",
+    "group": "besar"
+  },
+  {
+    "seed": "2026-08-02",
+    "group": "besar"
+  },
+  {
+    "seed": "2026-09-18",
+    "group": "besar"
+  },
+  {
+    "seed": "2024-01-06",
+    "group": "besar"
+  },
+  {
+    "seed": "2024-07-23",
+    "group": "besar"
+  },
+  {
+    "seed": "2024-07-11",
+    "group": "besar"
+  },
+  {
+    "seed": "2024-01-17",
+    "group": "besar"
+  },
+  {
+    "seed": "2024-07-12",
+    "group": "besar"
+  },
+  {
+    "seed": "2026-09-11",
+    "group": "besar"
+  },
+  {
+    "seed": "2025-04-26",
+    "group": "besar"
+  },
+  {
+    "seed": "2024-01-30",
+    "group": "besar"
+  },
+  {
+    "seed": "2026-04-12",
+    "group": "besar"
+  },
+  {
+    "seed": "2025-02-20",
+    "group": "besar"
+  },
+  {
+    "seed": "2025-06-26",
+    "group": "besar"
+  },
+  {
+    "seed": "2026-08-04",
+    "group": "besar"
+  },
+  {
+    "seed": "2024-01-13",
+    "group": "besar"
+  },
+  {
+    "seed": "2026-02-12",
+    "group": "besar"
+  },
+  {
+    "seed": "2025-04-19",
+    "group": "besar"
+  },
+  {
+    "seed": "2025-02-09",
+    "group": "besar"
+  },
+  {
+    "seed": "2025-10-03",
+    "group": "besar"
+  },
+  {
+    "seed": "2026-06-09",
+    "group": "besar"
+  },
+  {
+    "seed": "2024-02-05",
+    "group": "besar"
+  },
+  {
+    "seed": "2026-08-08",
+    "group": "besar"
+  },
+  {
+    "seed": "2025-10-28",
+    "group": "besar"
+  },
+  {
+    "seed": "2025-12-23",
+    "group": "besar"
+  }
+]
