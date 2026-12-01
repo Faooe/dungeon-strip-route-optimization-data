@@ -5,6 +5,8 @@ Analisis tambahan setelah review tersedia di
 hasil uji utama dan menyertakan data pengulangan inisialisasi, sensitivitas GA,
 benchmark dengan pemanasan seragam, serta kode masukan generator yang tidak
 berurutan.
+Laporan review yang tersimpan di folder studi mendokumentasikan versi naskah
+terdahulu; penomoran tabel pada naskah terbaru mengikuti uraian di bawah.
 
 Jalankan perintah dari akar salinan repositori baru. Naskah Word/PDF tidak ada di
 repositori. Kode game yang dipakai ialah
@@ -46,8 +48,9 @@ untuk pengulangan; angka waktu tidak diharapkan identik antarperangkat.
    python Studi_Rute_Fase3/phase4_validate.py
    ```
 
-   `exhaustive_per_seed.csv` dan `exhaustive_summary.json` memuat angka utama
-   Tabel 3–5 serta 7–9. `phase4_optimal_ties_per_seed.csv` memuat rerata metrik
+   `exhaustive_per_seed.csv` dan `exhaustive_summary.json` memuat hasil
+   enumerasi, ukuran ruang pencarian, dan metrik struktural yang digunakan
+   dalam tabel hasil. `phase4_optimal_ties_per_seed.csv` memuat rerata metrik
    pejalan acak atas seluruh susunan optimum yang seri. `validation.json` dan
    `phase4_validation.json` mencatat pemeriksaan ulang.
 
@@ -60,7 +63,8 @@ untuk pengulangan; angka waktu tidak diharapkan identik antarperangkat.
    ```
 
    `phase4_timing_methods/maps.jsonl` dan
-   `phase4_node_enumeration_per_seed.csv` menghasilkan waktu Tabel 6.
+   `phase4_node_enumeration_per_seed.csv` menghasilkan waktu pada Tabel 7
+   naskah terbaru.
    Skrip enumerasi memanaskan penilai pada 30 masukan sebelum mencatat semua
    1.000 waktu; empat metode tidak mempunyai tahap pemanasan terpisah.
    Enumerasi dan empat metode berada pada proses terpisah. Seleksi dan

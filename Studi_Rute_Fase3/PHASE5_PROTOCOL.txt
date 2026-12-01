@@ -26,8 +26,8 @@ phase5_latency_summary.py membaca waktu pengukuran ulang dari
 phase4_timing_methods/maps.jsonl dan phase4_node_enumeration_per_seed.csv.
 Komputer pengukuran: AMD Ryzen 7 8845HS, RAM fisik 8 GB, Windows 11 64-bit.
 Pengukuran ulang memakai Node.js v24.22.3; eksperimen utama Fase 2 memakai
-Node.js v22.20.0. Karena itu, angka waktu di Tabel 6 berasal dari pengukuran
-ulang dan dapat berbeda sedikit dari summary.json Fase 2.
+Node.js v22.20.0. Karena itu, angka waktu di Tabel 7 naskah terbaru berasal
+dari pengukuran ulang dan dapat berbeda sedikit dari summary.json Fase 2.
 
 Enumerasi: p99 232,012 ms; maksimum 550,433 ms; 256/1.000 seed melewati
 16,667 ms. Pencarian lokal empat titik awal: p99 2,193 ms; maksimum
